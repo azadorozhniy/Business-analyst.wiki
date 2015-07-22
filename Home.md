@@ -1,1 +1,1 @@
-Welcome to the Business-analyst wiki!
+Что такое БА? [Карьера в IT: должность Бизнес-аналитик](http://dou.ua/lenta/articles/business-analyst-position/)
